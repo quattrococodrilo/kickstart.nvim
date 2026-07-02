@@ -11,3 +11,5 @@ for file_name, type in vim.fs.dir(plugins_dir, { follow = true }) do
     require('custom.plugins.' .. module)
   end
 end
+
+vim.cmd.colorscheme 'onedark'
